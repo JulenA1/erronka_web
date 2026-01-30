@@ -19,26 +19,25 @@
         <li><a href="formularioa1.php">Kontaktua</a></li>
       </ul>
 
-<ul class="right-menu">
-    <li class="user-menu">
-        <img src="Pictures/user.png" class="logo user-icon" id="userIcon" alt="Usuario">
-
-        <ul class="dropdown" id="userDropdown">
-            <li><a href="perfil.php">Profila</a></li>
-            <li><a href="logout.php">Saioa itxi</a></li>
-        </ul>
-    </li>
-
-    <li>
-        <img src="Pictures/carrito.png" class="logo" alt="Carrito">
-    </li>
-</ul>
-
-
-
+      <ul class="right-menu">
+        <li class="user-menu">
+            <img src="Pictures/user.png" class="logo user-icon" id="userIcon" alt="Usuario">
+            <ul class="dropdown" id="userDropdown">
+                <li><a href="perfil.php">Profila</a></li>
+                <li><a href="historial.php">Historiala</a></li>
+                <li><a href="logout.php">Irten</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="Carrito.php">
+                <img src="Pictures/carrito.png" class="logo" alt="Carrito">
+            </a>
+        </li>
+      </ul>
     </nav>
   </div>
 </header>
+
 <script>
 document.addEventListener("DOMContentLoaded", function () {
     const userIcon = document.getElementById("userIcon");

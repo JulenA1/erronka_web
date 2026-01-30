@@ -38,20 +38,13 @@
         <label for="email">Posta elektronikoa:</label>
         <input type="email" id="email" name="email" placeholder="adibidea@posta.com">
 
-        <label for="arrazoia">Aukeratu mezuaren arrazoia:</label>
-        <select id="arrazoia" name="arrazoia" required>
-          <option value="">-- Aukeratu aukera bat --</option>
-          <option value="erosketa">Erosketa edo produktuari buruzko informazioa</option>
-          <option value="konponketa">Gailu baten konponketa</option>
-          <option value="salmenta">Gailu bat saltzea</option>
-        </select>
-		
-		<label for "kopurua">ekipo kopurua:</label>
-		<input type="kopurua" id="kopurua" name ="kopurua" placeholder="konpontzeko edo saltzeko baldin bada.">
+        <p>Erosketa edo produktuari buruzko informazioa</p>
+		<label for="produktua">Produktuaren izena:</label>
+    <input type="text" id="produktua" name="produktua" placeholder="Adierazi zein produktu den">
 		
         <label for="mensaje">Deskribapena:</label>
         <textarea id="mensaje" name="mensaje" rows="4" placeholder="Adierazi zure egoera"></textarea>
-
+        <p>Login egin aukera gehiago edukitzeko</p>
         <button type="submit">Bidali</button>
       </form>
     </div>

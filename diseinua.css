@@ -47,6 +47,78 @@ header {
     color: green !important;          /* 🔹 letras negras al pasar ratón */
 }
 
+/* Contenedor general del carrito */
+.carrito-container {
+    margin: 20px auto 40px auto;
+    width: 95%;
+    font-family: Arial, sans-serif;
+}
+
+/* Título del carrito */
+.carrito-container h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Tabla del carrito */
+.carrito-container table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* Celdas de la tabla */
+.carrito-container th,
+.carrito-container td {
+    border: 1px solid #ccc;
+    padding: 12px;
+}
+
+/* Imagen de productos en la tabla */
+.carrito-container table img {
+    max-width: 80px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Botón Comprar */
+.carrito-container button.comprar-btn {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+/* Efecto hover del botón */
+.carrito-container button.comprar-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Fila de total general */
+.carrito-container table tr.total-row td {
+    font-weight: bold;
+    background-color: #f9f9f9;
+}
+
+/* Contenedor del formulario centrado */
+.carrito-container form {
+    margin: 0 auto;
+}
+
+/* Texto de carrito vacío */
+.carrito-container p {
+    text-align: center;
+    font-size: 18px;
+    color: #666;
+    margin-top: 30px;
+}
 
 
 /*Web gunearen logoaren ezaugarriak dira*/

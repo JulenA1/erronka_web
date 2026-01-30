@@ -12,16 +12,48 @@
     <nav>
       <img src="Pictures/logo.png" class="logo" alt="Re-Tech Logo">
       <ul class="center-menu">
-        <li><a href="sarrera.php">Sarrera</a></li>
-        <li><a href="index.php">Denda</a></li>
-        <li><a href="gure_enpresa.php">Gure enpresa</a></li>
-        <li><a href="berriak.php">Berriak</a></li>
-        <li><a href="formularioa.php">Kontaktua</a></li>
-        <li><a href="Login.php">Login</a></li>
+        <li><a href="sarrera1.php">Sarrera</a></li>
+        <li><a href="index1.php">Denda</a></li>
+        <li><a href="gure_enpresa1.php">Gure enpresa</a></li>
+        <li><a href="berriak1.php">Berriak</a></li>
+        <li><a href="formularioa1.php">Kontaktua</a></li>
+      </ul>
+
+      <ul class="right-menu">
+        <li class="user-menu">
+            <img src="Pictures/user.png" class="logo user-icon" id="userIcon" alt="Usuario">
+            <ul class="dropdown" id="userDropdown">
+                <li><a href="perfil.php">Profila</a></li>
+                <li><a href="historial.php">Historiala</a></li>
+                <li><a href="logout.php">Irten</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="Carrito.php">
+                <img src="Pictures/carrito.png" class="logo" alt="Carrito">
+            </a>
+        </li>
       </ul>
     </nav>
   </div>
 </header>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const userIcon = document.getElementById("userIcon");
+    const dropdown = document.getElementById("userDropdown");
+
+    userIcon.addEventListener("click", function (e) {
+        e.stopPropagation();
+        dropdown.style.display =
+            dropdown.style.display === "block" ? "none" : "block";
+    });
+
+    document.addEventListener("click", function () {
+        dropdown.style.display = "none";
+    });
+});
+</script>
 
 <body>
   <main class="noticias">
@@ -40,7 +72,7 @@ Etorkizun digitalean, datuen kudeaketa arduratsua eta adimen artifizialaren kont
    
           <!-- todo el contenido completo de la noticia -->
         </p>
-        <a href="berriak.html" class="ver-mas">Itzuli</a>
+        <a href="berriak1.php" class="ver-mas">Itzuli</a>
       </div>
     </div>
   </main>

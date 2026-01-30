@@ -19,26 +19,25 @@
         <li><a href="formularioa1.php">Kontaktua</a></li>
       </ul>
 
-<ul class="right-menu">
-    <li class="user-menu">
-        <img src="Pictures/user.png" class="logo user-icon" id="userIcon" alt="Usuario">
-
-        <ul class="dropdown" id="userDropdown">
-            <li><a href="perfil.php">Profila</a></li>
-            <li><a href="logout.php">Saioa itxi</a></li>
-        </ul>
-    </li>
-
-    <li>
-        <img src="Pictures/carrito.png" class="logo" alt="Carrito">
-    </li>
-</ul>
-
-
-
+      <ul class="right-menu">
+        <li class="user-menu">
+            <img src="Pictures/user.png" class="logo user-icon" id="userIcon" alt="Usuario">
+            <ul class="dropdown" id="userDropdown">
+                <li><a href="perfil.php">Profila</a></li>
+                <li><a href="historial.php">Historiala</a></li>
+                <li><a href="logout.php">Irten</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="Carrito.php">
+                <img src="Pictures/carrito.png" class="logo" alt="Carrito">
+            </a>
+        </li>
+      </ul>
     </nav>
   </div>
 </header>
+
 <script>
 document.addEventListener("DOMContentLoaded", function () {
     const userIcon = document.getElementById("userIcon");
@@ -63,7 +62,7 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="info">
       <h3>Etorkizuna datuen inguruan biratzen da</h3>
       <p class="resumen">2025eko martxoaren 9a — Datuak bihurtu dira gaur egungo baliabiderik baliotsuena, eta enpresek zein erakundeek adimen artifizialaren eta analisiaren bidez erabakiak gidatzen dituzte.</p>
-	  <a href="Berria1.html" class="ver-mas">Gehiago ikusi</a>
+	  <a href="Berria11.php" class="ver-mas">Gehiago ikusi</a>
     </div>
   </div>
 
@@ -72,7 +71,7 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="info">
       <h3>Espainiako lehen ordenagailu kuantikoa Bartzelonan aurkeztu dute</h3>
       <p class="resumen">Bartzelona, 2025eko otsailaren 6a — Barcelona Supercomputing Center-ek Espainiako lehen ordenagailu kuantikoa aurkeztu du, teknologia guztiz europarrarekin egina.</p>
-	  <a href="Berria2.html" class="ver-mas">Gehiago ikusi</a>
+	  <a href="Berria22.php" class="ver-mas">Gehiago ikusi</a>
     </div>
   </div>
 
@@ -81,7 +80,7 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="info">
       <h3>Málagak OpenSouthCode 2025 hartuko du, software librearen ekitaldi nagusia</h3>
       <p class="resumen">Málaga, 2025eko maiatzaren 22a — OpenSouthCode 2025ek ehunka garatzaile eta ikertzaile bilduko ditu software librearen eta teknologia etikoaren alde.</p>
-		<a href="Berria3.html" class="ver-mas">Gehiago ikusi</a>
+		<a href="Berria33.php" class="ver-mas">Gehiago ikusi</a>
     </div>
   </div>
 </main>
