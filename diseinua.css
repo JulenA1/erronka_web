@@ -1,0 +1,764 @@
+/*Web gunearen goiburuaren ezaugarriak dira*/
+header {
+  width: 100%;/*zenbateko zabalera okupatzen duen*/
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);/*sombreado*/
+  position: sticky;/*header-aren posizioa, sticky da orrialdera itsatsita gelditzen dela eta ez del pantailatik mugitzen.*/
+  top: 0;/*adieraztendu orrialdetik goitik nolako margenetik itsatsita egon behar duen.*/
+  z-index: 1000;/*kokapen berdinean zerbait gehiago baldin badago, honek prioritatea ematen dio header gainetik agertzeari*/
+}
+.user-menu {
+    position: relative;
+    list-style: none;
+}
+
+.user-icon {
+    cursor: pointer;
+}
+
+.dropdown {
+    display: none;        /* oculto por defecto */
+    position: absolute;
+    right: 0;
+    top: 45px;
+    background-color: #fff; /* fondo blanco */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    min-width: 140px;
+    padding: 0;
+    z-index: 9999;
+}
+
+.dropdown li {
+    list-style: none;
+}
+
+/* enlaces dentro del dropdown */
+.dropdown li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #000 !important;          /* 🔹 letras negras antes de hover */
+    background-color: #fff !important; /* 🔹 fondo blanco antes de hover */
+}
+
+/* hover: fondo gris claro, letras negras */
+.dropdown li a:hover {
+    background-color: #f0f0f0 !important;
+    color: green !important;          /* 🔹 letras negras al pasar ratón */
+}
+
+/* Contenedor general del carrito */
+.carrito-container {
+    margin: 20px auto 40px auto;
+    width: 95%;
+    font-family: Arial, sans-serif;
+}
+
+/* Título del carrito */
+.carrito-container h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Tabla del carrito */
+.carrito-container table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* Celdas de la tabla */
+.carrito-container th,
+.carrito-container td {
+    border: 1px solid #ccc;
+    padding: 12px;
+}
+
+/* Imagen de productos en la tabla */
+.carrito-container table img {
+    max-width: 80px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Botón Comprar */
+.carrito-container button.comprar-btn {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+/* Efecto hover del botón */
+.carrito-container button.comprar-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Fila de total general */
+.carrito-container table tr.total-row td {
+    font-weight: bold;
+    background-color: #f9f9f9;
+}
+
+/* Contenedor del formulario centrado */
+.carrito-container form {
+    margin: 0 auto;
+}
+
+/* Texto de carrito vacío */
+.carrito-container p {
+    text-align: center;
+    font-size: 18px;
+    color: #666;
+    margin-top: 30px;
+}
+
+
+/*Web gunearen logoaren ezaugarriak dira*/
+.logo-container {
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  align-items: center;/*barruko elementu guztiak erdian lerrokatzen ditu*/
+  text-decoration: none;/*testu estiloak desegin (adibidez link-etan defektuz etortzen diren azpimarrak ezabatu)*/
+}
+
+.logo {
+  height: 50px;/* zenbateko altuera izango duen*/
+  width: auto;/*zabalera automatikoki ezarriko da irudiaren neurrietara*/
+  object-fit: contain;/*irudia moztu gabe gordetzea dagoen blokearen lekuan*/
+  transition: transform 0.3s ease;/*hover-aren transizioalen denbora*/
+}
+
+.logo:hover {
+  transform: scale(1.05);/*blokea transformatu eta 5% handitu*/
+}
+
+/*Sarrera html-aren orriaren atal nagusia da, honek banatzen du bitan orri nagusia eta barneko ezaugarriak zehazten ditu*/
+.landing-container {
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  gap: 20px;/*kontenedore barruko elementuen artean 20px-eko tartea sortzen du*/
+}
+
+.landing-left {
+  flex: 2;/*lehengo kontenedore barruen nola banatzen den lekua(neurriak)*/
+}
+
+.landing-left .info-block {
+display: flex; /* barruko elementuak lerro horizontal batean kokatuko dira modu malgu batean */
+gap: 20px; /* elementuen artean 20px-eko tartea sortzen du */
+align-items: flex-start; /* elementuak goiko aldean lerrokatzen dira (ez erdian edo behean) */
+flex-wrap: wrap; /* pantaila txikietan elementuak hurrengo lerroan jarriko dira, ez dira pilatuko */
+
+}
+
+
+
+
+.landing-left .info-block .landing-img {
+width: 350px; /* irudiaren zabalera 350px ezartzen du */
+height: auto; /* altuera automatikoki ezartzen du proportzioak mantenduz */
+border-radius: 8px; /* ertzak biribildu egiten ditu, diseinu leunagoa emanez */
+flex-shrink: 0; /* irudia ez dadin txikitu pantaila txikietan, bere tamaina gordetzen du */
+display: block; /* irudia bloke-elementu bihurtzen du, espazio oso bat hartzen du bere lerroan */
+
+}
+.landing-left .info-block .texto {
+  flex: 1; /*kontenedore barruen nola banatzen den lekua(neurriak)*/            
+}
+
+
+.landing-right {
+  flex: 1; /*kontenedore barruen nola banatzen den lekua(neurriak)*/
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  flex-direction: column;/* elementuak goitik behera antolatzen dira, zutabe baten moduan */
+}
+
+
+.info-block {
+  background: #fff;/*blokearen fondoaren kolorea*/
+  border-radius: 12px;/* blokearen bordeei 12px-eko borobil egitura ematen dizkie*/
+  padding: 15px;/* barruko edukia (testua, irudiak, etab.) bloke barruan 15px-eko tartearekin kokatzen du */
+  margin-bottom: 20px;/*barruko elementuak blokeatik beheko ataletik edukiko duen margina*/
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);/*sombreado*/
+}
+
+
+/*mapa kokatuta dagoen blokearen neurriak*/
+.mapa {
+  width: 100%;/*adierazten du blokearen zabalera*/
+  height: 200px;/*adierazten du blokearen altuera*/
+  margin-bottom: 15px;/*bloke barruko elementuak behetik edukiko duen margina*/
+}
+
+/*sarrera html barruan dauden berrien blokeen ezaugarriak*/
+.noticias-compact {
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  flex-direction: column;/* elementuak goitik behera antolatzen dira, zutabe baten moduan */
+  gap: 15px;/* elementuen artean 15px-eko tartea sortzen du */
+}
+
+.noticia-compact {
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  background: #fff;/*blokearen fondoaren kolorea*/
+  border-radius: 10px;/* blokearen bordeei 12px-eko borobil egitura ematen dizkie*/
+  overflow: hidden;/*blokearen barruko elementuak blokearen tamaina baino handiagoa ba dira, blokearen marginetatik ateratzen diren elementuak izkutatzen dira*/
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);/*sombreado*/
+}
+
+.noticia-compact img {
+  width: 80px;/*adierazten du blokearen zabalera*/
+  height: 80px;/*adierazten du blokearen altuera*/
+  object-fit: cover;/*irudiaren tamaina mantendu baino blokearen eremu osoa hartu dezan*/
+}
+
+.noticia-compact .info {
+  padding: 10px;/*blokearen barruan 10px-ko tartea utzi elementuraino*/
+}
+
+.noticia-compact h3 {
+  font-size: 14px;/*Letra tamaina*/
+  margin: 0 0 5px;/*blokea beheratik izango duen margina*/
+}
+
+.noticia-compact .resumen {
+  font-size: 12px;/*Letra tamaina*/
+  margin: 0 0 5px;/*blokea beheratik izango duen margina*/
+}
+
+.noticia-compact .ver-mas {
+  font-size: 12px;/*Letra tamaina*/
+  padding: 5px 8px;/*blokearen barruan tartea utzi elementuraino*/
+  text-decoration: none;/*testuaren dekorazioa desegiten du*/
+}
+
+
+
+/*Emen daude kokatuta html-en artean salto egiteko link-ak eta honek adierazten du bloquearen ezaugarriak*/
+.nav-bar {
+  background-color: #2c2c3a;/*fondoaren kolorea*/
+}
+
+.nav-bar nav {
+  display: flex;/*Elementuak lerro berean jartzen ditu, edukia malgutasunez antolatuz*/
+  justify-content: space-between;/*Elementua bitan banatzen du, bat ezkerraldean utziz eta bestea eskubialdean*/
+  align-items: center;/*blokearen elementuak erdialdean zentratzen ditu*/
+  padding: 10px 30px;/*blokearen barruan tartea utzi elementuraino*/
+}
+
+
+.center-menu {
+  list-style: none;/*zerrenda markatzaileak kentzen ditu*/
+  display: flex;/*/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  gap: 30px;/*blokearen barruko elementuen arten tartea uztea*/
+  margin: 0 auto;/*margina adierazten du eta horizontalki erdian ezartzen du*/
+  padding: 0;/*barneko tarteak kentzen ditu*/
+}
+
+.center-menu li a {
+  text-decoration: none;/*testuaren dekorazioa desegiten du*/
+  color: white;/*testuaren  kolorea ezartzen du*/
+  font-size: 16px;/*Letra tamaina*/
+  transition: color 0.3s ease;/*hover-aren transizioaren denboraldia ezartzen du*/
+}
+
+.center-menu li a:hover {
+  color: #4CAF50;/*testuaren kolorea ezartzen du*/
+}
+
+/* Menú derecho */
+.right-menu {
+  list-style: none;/*zerrenda markatzaileak kentzen ditu*/
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  gap: 20px;/*barruko elementuen arteko tartea*/
+  margin: 0;/*blokearen kalpoaldeko marginak kentzen ditu*/
+  padding: 0;/*blokearen barrualdeko marginak kentzen ditu*/
+}
+
+.right-menu li a {
+  text-decoration: none;/*testuaren dekorazioa kentzen du*/
+  color: #ddd;/*testuaren colorea ezartzen du*/
+  font-size: 15px;/*Letra tamaina*/
+  transition: color 0.3s ease;/*hover-aren transizioaren denboraldia ezartzen du*/
+}
+
+.right-menu li a:hover {
+  color: #4CAF50;/*testuaren kolorea adierazten du*/
+}
+/*index.html barnean dauden produktuentzako egindako blokeen ezaugarriak*/
+.productos {
+  display: grid;/*elementuak sare moduan antolatzen ditu*/
+  grid-template-columns: repeat(3, 1fr);/*3 zutabe sortzen ditu bakoitza blokearen zabalera berdinarekin*/
+  gap: 20px;/*barruko elementuen arteko tartea*/
+  padding: 30px;/*blokearen barnean iskinatik uzten den tartea elementuraino*/
+  justify-items: center;/*elementuak blokearen erdialdean zentratu*/
+}
+
+
+.producto {
+  background: #fff;/*blokearen kolorea*/
+  border-radius: 12px;/*blokearen bordearen zabalera*/
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);/*sombreado*/
+  overflow: hidden;/*blokearen neurritik ateratzen diren elementuak izkutatu*/
+  transition: transform 0.3s ease;/*hover-aren transizioaren denboraldia*/
+  width: 100%;/*blokearen zabalera*/
+}
+
+
+.producto:hover {
+  transform: translateY(-5px);/*blokea mugitu*/
+}
+
+
+.producto img {
+  width: 100%;/*blokearen zabalera*/
+  height: auto;/*automatikoki hartu barruko elementuek behar duen altuera*/
+  object-fit: contain;/*irudia bloke barruan sartu bere proportzioak mantenduz*/
+  max-height: 200px;/*hartu ahal duen altuera maximoa*/
+  background-color: #fff;/*blokearen fondoko kolorea*/
+  display: block;/*irudia elementu bloke bihurtu*/
+  margin: 0 auto;/*blokea ez edukitzea marginerik eta barruko elementuak zentratu*/
+}
+
+
+
+
+.producto .info {
+  padding: 15px;/*barruko elementuak duten margina iskinarekiko*/
+}
+
+.producto .info h3 {
+  text-align: center;/*blokean testua zentratu egingo da blokearen erdialdean*/
+}
+
+.producto .info p {
+  text-align: left;/*testua ezkerraldean alineatuta*/
+}
+/*Web orrialdearen beheran agertuko den footer-aren blokearen ezaugarriak, header-aren ezaugarriekin lotura dauke.*/
+footer {
+  background-color: #1e1e2f;/*blokearen fondoko kolorea*/
+  color: #fff;/*testuaren kolorea*/
+  padding: 30px;/*barruko elementuak izango duten margina iskinarekiko*/
+  margin-top: 40px;/*blokearen margina goitik*/
+}
+
+.footer-content {
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  justify-content: space-between;/*barruko elementuen arteko tartea automatiko ezarri*/
+  align-items: flex-start;/*elementuak goian ezarri, blokearen hasieran*/
+  flex-wrap: wrap;/*elementuak ez badira sartzen hurrengo lerrora pasatzen dira*/
+  gap: 30px;/*barruko elementuen arteko tartea*/
+}
+
+
+.footer-left h3 {
+  margin: 0; /*blokearen margina beste blokeekiko*/
+  color: #4CAF50; /*testuaren kolorea*/
+}
+.footer-left p {
+  font-size: 14px;/*testuaren letra tamaina*/
+  color: #ccc;/*testuaren kolorea*/
+}
+
+
+.footer-center p {
+  margin: 5px 0;/*blokea izango duen margina goiko elementuekiko*/
+  font-size: 14px;/*testuaren letra tamaina*/
+  color: #ddd;/*testuaren kolorea*/
+}
+
+
+.footer-right h4 {
+  margin-bottom: 10px;/*blokeak izango duen margina beheko elementuekiko*/
+  color: #fff;/*testuaren kolorea*/
+}
+.footer-right ul {
+  list-style: none;/*zerrenda estiloak kendu*/
+  padding: 0;/*barruko marginarik ez*/
+  margin: 0;/*blokea kanpoko marginarik ez*/
+}
+.footer-right ul li {
+  margin: 5px 0;/*blokea gohiko elementuekiko margina*/
+}
+.footer-right ul li a {
+  text-decoration: none;/*testu dekoraziorik ez*/
+  color: #ddd;/*testuaren kolorea*/
+  font-size: 14px;/*Letra tamaina*/
+  transition: color 0.3s ease;/*hover-aren transizioaren denboraldia*/
+}
+.footer-right ul li a:hover {
+  color: #4CAF50;/*testuaren kolorea*/
+}
+/*Bai formulario.html bai login eta erregistratu html-ko bloque nagusiaren ezaugarriak*/
+.formulario-container {
+  flex: 1;/*blokearen edukientzako neurria*/ 
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  justify-content: center;/*barruko elementuak erdialdean zentratu*/
+  align-items: center;/*blokearen barruko elementuak zentratuko dira blokearen erdialdean*/
+  padding: 40px;/*barruko elementuak blokearen iskinarekiko margina*/
+}
+
+
+.formulario {
+  background: #fff;/*blokearen fondoko kolorea*/
+  padding: 30px;/*barruko elementuak blokearen iskinarekiko margina*/
+  border-radius: 12px;/*bordearen borobiltzea*/
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);/*sombreado*/
+  max-width: 400px;/*blokearentzako zabalera maximoa*/
+  width: 100%;/*blokearen zabalera*/
+}
+
+.formulario h2 {
+  text-align: center;/*blokearen testua erdialdean zentratuta egotea*/
+  margin-bottom: 15px;/*blokearen margina beherako elementuekiko*/
+  color: #1e1e2f;/*testuaren kolorea*/
+}
+
+.formulario p {
+  text-align: center;/*blokearen testua erdialdean zentratuta egotea*/
+  margin-bottom: 20px;/*blokearen margina beherako elementuekiko*/
+  color: #555;/*testuaren colorea*/
+}
+
+
+.formulario label {
+  display: block;/*elementua bloke moduan ezartzen du*/
+  margin: 10px 0 5px;/*blokearen margina beste elementuekiko*/
+  font-weight: bold;/*testu lodia bihurtu*/
+  font-size: 14px;/*Letra tamaina*/
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;/*blokearen zabalera*/
+  padding: 10px;/*bloke barruko elementuen margina iskinaekiko*/
+  border: 1px solid #ccc;/*bordearen ezaugarriak*/
+  border-radius: 8px;/*bordearen borobiltzea*/
+  margin-bottom: 15px;/*blokearen margina beheko elementuekiko*/
+  font-size: 14px;/*Letra tamaina*/
+}
+
+
+.formulario button {
+  width: 100%;/*blokearen zabalera*/
+  padding: 12px;/*blokearen barruko elementuak iskinarekiko margina*/
+  background-color: #4CAF50;/*blokearen fondoko kolorea*/
+  border: none;/*ez edukitzea borderik*/
+  border-radius: 8px;/*borderren borobiltzea*/
+  color: white;/*testuaren kolorea*/
+  font-size: 16px;/*Letra tamaina*/
+  cursor: pointer;/*xagua gainetik igarotzen bada klikagarria dela erakutsi*/
+  transition: background 0.3s ease;/*hover-aren transizioaren denboraldia*/
+}
+
+.formulario button:hover {
+  background-color: #45a049;/*blokearen fondoko kolorea*/
+}
+/* gure empresa html-aren bloque nagusiaren ezaugarriak */
+.empresa-bloque {
+  flex: 1;/*blokearen edukientzako neurria*/
+  padding: 10px;/*blokearen barruko elementuen iskinarekiko margina*/
+  box-sizing: border-box;/*padding eta border blokearen barneko neurrik bihurtzen ditu*/
+  width: 100%; /*blokearen zabalera*/
+  margin: 0; /*blokearen margina beste elementuekiko*/
+  text-align: left; /*blokearen elementuak ezkerraldean alineatuta */
+  line-height: 1.6;/*lerroen arteko altuera ezartzen du*/
+  color: #333;/*testuaren kolorea*/
+}
+
+
+
+.empresa-bloque h1 {
+  font-size: 28px;/*Letra tamaina*/
+  margin-bottom: 20px;/*blokearen margina beheko elementuekiko*/
+}
+
+.empresa-bloque h2 {
+  font-size: 22px;/*Letra tamaina*/
+  margin-top: 30px;/*blokearen margina gohiko elementuekiko*/
+  margin-bottom: 15px;/*blokearen margina beheko elementuekiko*/
+}
+
+.empresa-bloque p {
+  margin-bottom: 15px;/*blokearen margina beheko elementuekiko*/
+  font-size: 16px;/*Letra tamaina*/
+}
+/*Berrien html-ko bloke nagusiaren ezaugarriak*/
+.noticias {
+  display: grid;/*elementuak sare sistema antolatzen ditu*/
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));/*zutabe automatikoak sortu eta neurriak eman*/
+  gap: 25px;/*barruko elementuen arteko neurriak*/
+  padding: 30px;/*barruko elementuak blokearen iskinarekiko margina*/
+}
+
+
+.noticia {
+  background: #fff;/*blokearen fondoko kolorea*/
+  border-radius: 12px;/*borderraren biribiltzea*/
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);/*sombreado*/
+  overflow: hidden;/*blokearen neurritik ateratzen diren elementuak izkutatu*/
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  flex-direction: column;/*elementuak bata bestearen azpian kokatu*/
+  transition: transform 0.3s ease;/*hover-aren transizioaren denboraldia*/
+}
+
+.noticia:hover {
+  transform: translateY(-5px);/*blokea goraka mugitu*/
+}
+
+
+.noticia img {
+  width: 100%;/* blokearen zabalera*/
+  height: 250px;/* blokearen altuera */
+  object-fit: contain;/*irudi osoa erakusten du moztu gabe*/
+  background-color: #fff;/* blokearen fondoko kolorea */
+  display: block;/*elementua bloke moduan jartzen du*/
+}
+
+
+
+.noticia .info {
+  padding: 20px;/*blokearen barruko elementuak iskinarekiko margina*/
+}
+
+.noticia h3 {
+  margin: 0 0 10px;/*blokearen barruko elementuak iskinarekiko margina*/
+  color: #1e1e2f;/*testuaren kolorea*/
+  font-size: 20px;/*Letra tamaina*/
+}
+
+.noticia p {
+  margin-bottom: 10px;/*blokearen margina beheko elementuekiko*/
+  color: #555;/*testuaren kolorea*/
+  line-height: 1.5;/*testu lerroen arteko distantzia*/
+}
+
+
+
+.noticia .ver-mas {
+  background-color: #4CAF50;/*blokearen fondoko kolorea*/
+  color: #fff;/*testuaren kolorea*/
+  border: none;/*borderrarik ez*/
+  border-radius: 8px;/*iskinen biribilketa*/
+  padding: 10px;/*blokearen barruko elementuak iskinarekiko margina*/
+  cursor: pointer;/*xagua blokearen gainetik pasatzerakoan klikatzea ahal dela antza eman*/
+  font-size: 14px;/*Letra tamaina*/
+  transition: background 0.3s ease;/*hover-aren transizioaren denboraldia*/
+  text-decoration: none;/*testuaren dekorazioa ezabatu*/
+}
+
+.noticia .ver-mas:hover {
+  background-color: #45a049;/*blokearen fondoko kolorea*/
+}
+
+.producto .ver-mas {
+  background-color: #4CAF50;/*blokearen fondoko kolorea*/
+  color: #fff;/*testuaren kolorea*/
+  border: none;/*borderrik ez eduki*/
+  border-radius: 8px;/*iskinen birbilketa*/
+  padding: 10px;/*blokearen barruko elementuak iskinarekiko duten margina*/
+  cursor: pointer;/*xagua blokearen gainetik pasatzerakoan klikatzea ahal dela antza eman*/
+  font-size: 14px;/*Letra tamaina*/
+  transition: background 0.3s ease;/*hover-aren transizioren denboraldia*/
+  text-decoration: none;/*testuaren dekorazioa desegin*/
+}
+
+.producto .ver-mas:hover {
+  background-color: #45a049;/*blokearen fondoko kolorea*/
+}
+
+/* Login html barruko ezaugarriak */
+.login-form h2 {
+  color: #1e1e2f;/*testuaren kolorea*/
+}
+
+.login-form p {
+  color: #555;/*testuaren kolorea*/
+}
+
+.login-form input {
+  border: 1px solid #ccc;/*borderraren neurria eta ezaugarriak*/
+  border-radius: 8px;/*iskinen biribilketa*/
+  padding: 10px;/*blokearen barruan elementuak iskinarekiko margina*/
+  margin-bottom: 15px;/*blokearen margina beheko elementuekiko*/
+  font-size: 14px;/*testuaren letra tamaina*/
+}
+
+.login-form button {
+  background-color: #4CAF50;/*blokearen fondoko kolorea*/
+  color: #fff;/*testuaren kolorea*/
+  border-radius: 8px;/*iskinaren biribilketa*/
+  padding: 12px;/*blokearen barruko elementuak iskinarekiko margina*/
+  cursor: pointer;/*xagua blokearen gainetik pasatzerakoan klikatzea ahal dela antza eman*/
+  font-size: 16px;/*Letra tamaina*/
+  transition: background 0.3s ease;/*hover-aren transizioaren denboraldia*/
+}
+
+.login-form button:hover {
+  background-color: #45a049;/*blokearen fondoko kolorea*/
+}
+
+.login-form a {
+  color: #4CAF50;/*testuaren kolorea*/
+  text-decoration: none;/*testuaren dekorazioa desegin*/
+}
+
+.login-form a:hover {
+  text-decoration: underline;/*testuaren dekorazioa ezarri*/
+}
+/*Produktuak html-ko barneko produktuen balorazioa egiteko blokeak dituen ezaugarriak*/
+.product-rating {
+  margin-top: 15px;/*blokearen margina gohiko elementuekiko*/
+}
+
+.stars {
+  display: flex;/*barruko elementuak lerro horizontal batean kokatuko dira modu flexible eta aldagarri batean*/
+  flex-direction: row-reverse;/*elementuen ordena alderantziz jartzen du*/
+  justify-content: flex-end;/*elementuak eduki ontziaren bukaeran kokatzen ditu*/
+  margin-bottom: 5px;/*blokearen margina beheko elementuekiko*/
+}
+
+.stars input {
+  display: none;/*elementua izkutatzen du*/
+}
+
+.stars label {
+  font-size: 20px;/*Letra tamaina*/
+  color: #ccc;/*testuaren kolorea*/
+  cursor: pointer;/*xagua blokearen gainetik pasatzerakoan klikatzea ahal dela antza eman*/
+}
+
+.stars input:checked ~ label,
+.stars label:hover,
+.stars label:hover ~ label {
+  color: gold;/*klikatutako edo gainetik pasatako izarrari gold kolorea eman*/
+}
+
+.product-rating textarea {
+  width: 100%;/*blokearen zabalera*/
+  margin-bottom: 5px;/*blokearen margina beheko elementuekiko*/
+  padding: 5px;/*blokearen barruko elementuak iskinarekiko margina*/
+}
+
+.product-rating button {
+  background-color: #007bff;/*blokearen fondoko kolorea*/
+  color: white;/*testuaren kolorea*/
+  border: none;/*borderrarik ez*/
+  padding: 5px 10px;/*blokearen barruko elementuak iskinekiko marginak*/
+  cursor: pointer;/*xagua blokearen gainetik pasatzerakoan klikatzea ahal dela antza eman*/
+}
+
+.product-rating button:hover {
+  background-color: #0056b3;/*blokearen fondoko kolorea*/
+}
+/* ================== Estilos específicos para perfil ================== */
+
+/* Contenedor principal del perfil */
+.perfil-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Título */
+.perfil-container h2 {
+    margin-bottom: 25px;
+    color: #1e1e2f;
+    font-size: 28px;
+}
+
+/* Icono usuario */
+.perfil-container .user-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #f0f0f0;
+    display: block;
+    margin: 0 auto 20px auto;
+    object-fit: cover;
+}
+
+/* Info del perfil */
+.perfil-container p {
+    font-size: 16px;
+    margin: 10px 0;
+    color: #333;
+    text-align: left;
+}
+
+.perfil-container p strong {
+    color: #4CAF50;
+}
+
+/* Botón editar perfil */
+.perfil-container .edit-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #4CAF50;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.perfil-container .edit-btn:hover {
+    background-color: #45a049;
+}
+/* Historial de pedidos */
+.historial-container {
+    width: 90%;
+    margin: 20px auto;
+}
+
+.pedido {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background: #fff; /* Fondo blanco */
+}
+
+.pedido h3 {
+    margin-top: 0;
+    font-size: 1.2em;
+    color: #333;
+}
+
+.historial-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.historial-table th, .historial-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.historial-table th {
+    background-color: #eaeaea;
+}
+
+.historial-table img {
+    max-width: 50px;
+    height: auto;
+}
+
+.pedido-total {
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #2a9d8f; /* verde suave para destacar total */
+}
