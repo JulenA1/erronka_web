@@ -32,6 +32,7 @@
       <img src="Pictures/data.png" alt="Noticia 1">
       <div class="info">
         <h3>Etorkizuna datuen inguruan biratzen da</h3>
+        
         <p>
 2025eko martxoaren 9a.  
 Gaur egun, datuak dira enpresen eta erakundeen baliabide estrategiko nagusia. Sektore guztiek —industria, osasuna, hezkuntza edo administrazio publikoa— datuen analisia eta adimen artifiziala (AA) erabiltzen dituzte erabakiak modu eraginkorragoan hartzeko.  
